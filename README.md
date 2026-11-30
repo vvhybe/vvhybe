@@ -10,16 +10,16 @@ I'm Yassine Bouba. On the internet I'm **vvhybe** (whybe7, before that). I'm a f
 
 Every project I take on is a case file on [vvhybe.com/work](https://vvhybe.com/work/): **open** while it's being worked on, **closed** once it shipped, **cold** once it's archived. These are the ones on the wall.
 
-| case | | |
+| case | what it is | status |
 | --- | --- | --- |
-| [**BigBang Cloud**](https://vvhybe.com/work/bigbang-cloud/) | Managed ERP hosting on a private cloud, and the site I designed and built to launch it: one day over Marrakech, in one scroll. | open · at BigBang.ma |
-| [**Papyrus**](https://vvhybe.com/work/papyrus/) | A PDF rendering service for business apps: post the data, get a job id, download the PDF. InvoiceStamp's PDFs come from it. | closed · at BigBang.ma |
-| [**InvoiceStamp**](https://vvhybe.com/work/invoicestamp/) | Beautiful invoices, in seconds. An invoice and quote maker for iPhone, with Android next, a help center and a free generator on the web. | closed · at BigBang.ma |
-| [**Odoo POS modules**](https://vvhybe.com/work/bigbang-pos/) | Point-of-sale modules for Odoo 14 to 17, published on the Odoo Apps Store under BigBang.MA. | closed · at BigBang.ma |
-| [**Odoo Client**](https://vvhybe.com/work/odoo-client/) | A typed JSON-RPC and XML-RPC client for Odoo 14 to 19, for Node.js, Next.js and React. [npm](https://www.npmjs.com/package/@vvhybe/odoo-client) | closed · my own |
-| [**jnaninyoga command center**](https://vvhybe.com/work/jnaninyoga-command-center/) | The studio's back office, on her phone: the week, check-ins, a credits wallet per student, health alerts, B2B invoicing, and the website's facts. | closed · client work |
-| [**jnaninyoga**](https://vvhybe.com/work/jnaninyoga/) | A yoga studio's new site, made from its own logo, Marrakech's real sky, and a minute to breathe. | closed · client work |
-| [**tebzira**](https://vvhybe.com/work/tebzira/) | Agent skills, blended in Marrakech: the recipes I use to ship real work, for Claude Code, Codex, Cursor and anything that reads Agent Skills. | open · my own |
+| [**BigBang Cloud**](https://vvhybe.com/work/bigbang-cloud/)<br><sub>at BigBang.ma, 2026</sub> | Managed ERP hosting on a private cloud, and the site I designed and built to launch it: one day over Marrakech, in one scroll. | open |
+| [**Papyrus**](https://vvhybe.com/work/papyrus/)<br><sub>at BigBang.ma, 2025-26</sub> | A PDF rendering service for business apps: post the data, get a job id, download the PDF. InvoiceStamp's PDFs come from it. | closed |
+| [**InvoiceStamp**](https://vvhybe.com/work/invoicestamp/)<br><sub>at BigBang.ma, 2026</sub> | Beautiful invoices, in seconds. An invoice and quote maker for iPhone, with Android next, a help center and a free generator on the web. | closed |
+| [**Odoo POS modules**](https://vvhybe.com/work/bigbang-pos/)<br><sub>at BigBang.ma, 2023-now</sub> | Point-of-sale modules for Odoo 14 to 17, published on the Odoo Apps Store under BigBang.MA. | closed |
+| [**Odoo Client**](https://vvhybe.com/work/odoo-client/)<br><sub>my own, 2026</sub> | A typed JSON-RPC and XML-RPC client for Odoo 14 to 19, for Node.js, Next.js and React. [npm](https://www.npmjs.com/package/@vvhybe/odoo-client) | closed |
+| [**jnaninyoga command center**](https://vvhybe.com/work/jnaninyoga-command-center/)<br><sub>client work, 2026</sub> | The studio's back office, on her phone: the week, check-ins, a credits wallet per student, health alerts, B2B invoicing, and the website's facts. | closed |
+| [**jnaninyoga**](https://vvhybe.com/work/jnaninyoga/)<br><sub>client work, 2026</sub> | A yoga studio's new site, made from its own logo, Marrakech's real sky, and a minute to breathe. | closed |
+| [**tebzira**](https://vvhybe.com/work/tebzira/)<br><sub>my own, 2026</sub> | Agent skills, blended in Marrakech: the recipes I use to ship real work, for Claude Code, Codex, Cursor and anything that reads Agent Skills. | open |
 
 The cold ones, kept for the record, are in [the archive](https://vvhybe.com/work/), all the way back to a cactus shop in 2021.
 
@@ -32,13 +32,11 @@ The cold ones, kept for the record, are in [the archive](https://vvhybe.com/work
 
 ## the toolkit
 
-| | |
-| --- | --- |
-| **by day**, for the bills | Python · Odoo 14–19 · FastAPI · Redis · Docker · JSON-RPC · XML-RPC |
-| **by night**, for the thrills | TypeScript · Next.js · React · Node.js · Supabase · Drizzle · Tailwind CSS · shadcn/ui · Express · MongoDB · Firebase · three.js · WebGL · GLSL |
-| **in the shell** | Bash · Lua · Git · Vitest · Jest · Playwright |
-| **in the studio**, the fine arts side | Illustrator · Photoshop · Figma · After Effects · Premiere Pro |
-| **learning**, currently hurting | Rust · Go · NixOS · NestJS |
+- **by day**, for the bills: Python · Odoo 14–19 · FastAPI · Redis · Docker · JSON-RPC · XML-RPC
+- **by night**, for the thrills: TypeScript · Next.js · React · Node.js · Supabase · Drizzle · Tailwind CSS · shadcn/ui · Express · MongoDB · Firebase · three.js · WebGL · GLSL
+- **in the shell**: Bash · Lua · Git · Vitest · Jest · Playwright
+- **in the studio**, the fine arts side: Illustrator · Photoshop · Figma · After Effects · Premiere Pro
+- **learning**, currently hurting: Rust · Go · NixOS · NestJS
 
 ## by hand
 
