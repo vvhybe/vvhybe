@@ -1,4 +1,4 @@
-<a href="https://vvhybe.com"><img src="assets/header.png" width="100%" alt="i write scripts to draw zer0s and 0n1s. The line set around vvhybe's mark, the YB monogram in polished silver, on night."></a>
+[![i write scripts to draw zer0s and 0n1s. The line set around vvhybe's mark, the YB monogram in polished silver, on night.](assets/header.png)](https://vvhybe.com)
 
 I'm Yassine Bouba. On the internet I'm **vvhybe** (whybe7, before that). I'm a full-stack software engineer and artist in Marrakech, and my work bridges two worlds: enterprise business logic and modern web ecosystems.
 
@@ -12,14 +12,14 @@ Every project I take on is a case file on [vvhybe.com/work](https://vvhybe.com/w
 
 | case | what it is | status |
 | --- | --- | --- |
-| [**BigBang Cloud**](https://vvhybe.com/work/bigbang-cloud/)<br><sub>at BigBang.ma, 2026</sub> | Managed ERP hosting on a private cloud, and the site I designed and built to launch it: one day over Marrakech, in one scroll. | open |
-| [**Papyrus**](https://vvhybe.com/work/papyrus/)<br><sub>at BigBang.ma, 2025-26</sub> | A PDF rendering service for business apps: post the data, get a job id, download the PDF. InvoiceStamp's PDFs come from it. | closed |
-| [**InvoiceStamp**](https://vvhybe.com/work/invoicestamp/)<br><sub>at BigBang.ma, 2026</sub> | Beautiful invoices, in seconds. An invoice and quote maker for iPhone, with Android next, a help center and a free generator on the web. | closed |
-| [**Odoo POS modules**](https://vvhybe.com/work/bigbang-pos/)<br><sub>at BigBang.ma, 2023-now</sub> | Point-of-sale modules for Odoo 14 to 17, published on the Odoo Apps Store under BigBang.MA. | closed |
-| [**Odoo Client**](https://vvhybe.com/work/odoo-client/)<br><sub>my own, 2026</sub> | A typed JSON-RPC and XML-RPC client for Odoo 14 to 19, for Node.js, Next.js and React. [npm](https://www.npmjs.com/package/@vvhybe/odoo-client) | closed |
-| [**jnaninyoga command center**](https://vvhybe.com/work/jnaninyoga-command-center/)<br><sub>client work, 2026</sub> | The studio's back office, on her phone: the week, check-ins, a credits wallet per student, health alerts, B2B invoicing, and the website's facts. | closed |
-| [**jnaninyoga**](https://vvhybe.com/work/jnaninyoga/)<br><sub>client work, 2026</sub> | A yoga studio's new site, made from its own logo, Marrakech's real sky, and a minute to breathe. | closed |
-| [**tebzira**](https://vvhybe.com/work/tebzira/)<br><sub>my own, 2026</sub> | Agent skills, blended in Marrakech: the recipes I use to ship real work, for Claude Code, Codex, Cursor and anything that reads Agent Skills. | open |
+| [**BigBang Cloud**](https://vvhybe.com/work/bigbang-cloud/) | Managed ERP hosting on a private cloud, and the site I designed and built to launch it: one day over Marrakech, in one scroll. _At BigBang.ma, 2026._ | open |
+| [**Papyrus**](https://vvhybe.com/work/papyrus/) | A PDF rendering service for business apps: post the data, get a job id, download the PDF. InvoiceStamp's PDFs come from it. _At BigBang.ma, 2025-26._ | closed |
+| [**InvoiceStamp**](https://vvhybe.com/work/invoicestamp/) | Beautiful invoices, in seconds. An invoice and quote maker for iPhone, with Android next, a help center and a free generator on the web. _At BigBang.ma, 2026._ | closed |
+| [**Odoo POS modules**](https://vvhybe.com/work/bigbang-pos/) | Point-of-sale modules for Odoo 14 to 17, published on the Odoo Apps Store under BigBang.MA. _At BigBang.ma, 2023-now._ | closed |
+| [**Odoo Client**](https://vvhybe.com/work/odoo-client/) | A typed JSON-RPC and XML-RPC client for Odoo 14 to 19, for Node.js, Next.js and React. _My own, 2026, on [npm](https://www.npmjs.com/package/@vvhybe/odoo-client)._ | closed |
+| [**jnaninyoga command center**](https://vvhybe.com/work/jnaninyoga-command-center/) | The studio's back office, on her phone: the week, check-ins, a credits wallet per student, health alerts, B2B invoicing, and the website's facts. _Client work, 2026._ | closed |
+| [**jnaninyoga**](https://vvhybe.com/work/jnaninyoga/) | A yoga studio's new site, made from its own logo, Marrakech's real sky, and a minute to breathe. _Client work, 2026._ | closed |
+| [**tebzira**](https://vvhybe.com/work/tebzira/) | Agent skills, blended in Marrakech: the recipes I use to ship real work, for Claude Code, Codex, Cursor and anything that reads Agent Skills. _My own, 2026._ | open |
 
 The cold ones, kept for the record, are in [the archive](https://vvhybe.com/work/), all the way back to a cactus shop in 2021.
 
@@ -45,6 +45,10 @@ Away from the keyboard I draw manga, catch candid moments with my camera, and wr
 ## look closer
 
 Look closer at anything on [vvhybe.com](https://vvhybe.com): underneath, it's zeros and ones. And if you're the kind who opens the console, open it.
+
+## this page
+
+It's GitHub's own Markdown and nothing else: headings, a table, lists, links and one picture. No widgets, no stat cards, no typing animations, no badges, no HTML. A README can say who you are with the parts every README already has. The picture is rendered from the same 3D model my site uses.
 
 ---
 
