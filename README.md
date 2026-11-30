@@ -13,9 +13,9 @@ Every project I take on is a case file on [vvhybe.com/work](https://vvhybe.com/w
 | case | what it is | status |
 | --- | --- | --- |
 | [**BigBang Cloud**](https://vvhybe.com/work/bigbang-cloud/) | Managed ERP hosting on a private cloud, and the site I designed and built to launch it: one day over Marrakech, in one scroll. _At BigBang.ma, 2026._ | open |
-| [**Papyrus**](https://vvhybe.com/work/papyrus/) | A PDF rendering service for business apps: post the data, get a job id, download the PDF. InvoiceStamp's PDFs come from it. _At BigBang.ma, 2025-26._ | closed |
+| [**Papyrus**](https://vvhybe.com/work/papyrus/) | A PDF rendering service for business apps: post the data, get a job id, download the PDF. InvoiceStamp's PDFs come from it. _At BigBang.ma, 2025‑26._ | closed |
 | [**InvoiceStamp**](https://vvhybe.com/work/invoicestamp/) | Beautiful invoices, in seconds. An invoice and quote maker for iPhone, with Android next, a help center and a free generator on the web. _At BigBang.ma, 2026._ | closed |
-| [**Odoo POS modules**](https://vvhybe.com/work/bigbang-pos/) | Point-of-sale modules for Odoo 14 to 17, published on the Odoo Apps Store under BigBang.MA. _At BigBang.ma, 2023-now._ | closed |
+| [**Odoo POS modules**](https://vvhybe.com/work/bigbang-pos/) | Point-of-sale modules for Odoo 14 to 17, published on the Odoo Apps Store under BigBang.MA. _At BigBang.ma, 2023‑now._ | closed |
 | [**Odoo Client**](https://vvhybe.com/work/odoo-client/) | A typed JSON-RPC and XML-RPC client for Odoo 14 to 19, for Node.js, Next.js and React. _My own, 2026, on [npm](https://www.npmjs.com/package/@vvhybe/odoo-client)._ | closed |
 | [**jnaninyoga command center**](https://vvhybe.com/work/jnaninyoga-command-center/) | The studio's back office, on her phone: the week, check-ins, a credits wallet per student, health alerts, B2B invoicing, and the website's facts. _Client work, 2026._ | closed |
 | [**jnaninyoga**](https://vvhybe.com/work/jnaninyoga/) | A yoga studio's new site, made from its own logo, Marrakech's real sky, and a minute to breathe. _Client work, 2026._ | closed |
