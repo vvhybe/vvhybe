@@ -1,182 +1,55 @@
-<div align="center">
+[![i write scripts to draw zer0s and 0n1s. The line set around vvhybe's mark, the YB monogram in polished silver, on night.](assets/header.png)](https://vvhybe.com)
 
-```txt
-██╗   ██╗██╗   ██╗██╗  ██╗██╗   ██╗██████╗ ███████╗
-██║   ██║██║   ██║██║  ██║╚██╗ ██╔╝██╔══██╗██╔════╝
-██║   ██║██║   ██║███████║ ╚████╔╝ ██████╔╝█████╗  
-╚██╗ ██╔╝╚██╗ ██╔╝██╔══██║  ╚██╔╝  ██╔══██╗██╔══╝  
- ╚████╔╝  ╚████╔╝ ██║  ██║   ██║   ██████╔╝███████╗
-  ╚═══╝    ╚═══╝  ╚═╝  ╚═╝   ╚═╝   ╚═════╝ ╚══════╝
-```
+I'm Yassine Bouba. On the internet I'm **vvhybe** (whybe7, before that). I'm a full-stack software engineer and artist in Marrakech, and my work bridges two worlds: enterprise business logic and modern web ecosystems.
 
-[![typing](https://readme-typing-svg.demolab.com?font=Victor+Mono&weight=500&size=18&duration=2600&pause=900&color=808080&center=true&vCenter=true&width=640&lines=ERP+and+Odoo+for+the+bills.;TypeScript+and+Next.js+for+the+thrills.;Learning+Rust.+Losing+arguments+to+the+borrow+checker.;Drawing+manga+I+will+finish+someday.)](https://vvhybe.com)
+**By day** I'm a software engineer at BigBang.ma, working in Python and Odoo since 2023: data models, operational workflows, point-of-sale modules on the Odoo Apps Store, and concrete business problems solved within strict constraints. It pays the bills.
 
-![visit](https://img.shields.io/badge/vvhybe.com-000?style=for-the-badge&labelColor=fff&color=000&label=visit)
-![based](https://img.shields.io/badge/Marrakech-MA-000?style=for-the-badge&labelColor=fff&color=000&label=based)
-![palette](https://img.shields.io/badge/two_colours_only-000?style=for-the-badge&labelColor=fff&color=000&label=palette)
+**By night** I build clean web apps in TypeScript and Next.js. That's the part that pays in thrills. And I'm learning Rust, mostly so the borrow checker can teach me humility.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/boot-dark.svg">
-  <img alt="vvhybe boot log: /day is erp, odoo, backend. /night is typescript, next.js, open source. /atelier is manga, photography and a book in arabic. Rust is still fighting the borrow checker." src="assets/boot-light.svg" width="820">
-</picture>
+## the work
 
-</div>
+Every project I take on is a case file on [vvhybe.com/work](https://vvhybe.com/work/): **open** while it's being worked on, **closed** once it shipped, **cold** once it's archived. These are the ones on the wall.
 
-```txt
-vvhybe@marrakech:~$ whoami
-yassine bouba. erp developer by day, web builder by night.
-computer science and fine arts. based in marrakech.
-```
+| case | what it is | status |
+| --- | --- | --- |
+| [**BigBang Cloud**](https://vvhybe.com/work/bigbang-cloud/) | Managed ERP hosting on a private cloud, and the site I designed and built to launch it: one day over Marrakech, in one scroll. _At BigBang.ma, 2026._ | open |
+| [**Papyrus**](https://vvhybe.com/work/papyrus/) | A PDF rendering service for business apps: post the data, get a job id, download the PDF. InvoiceStamp's PDFs come from it. _At BigBang.ma, 2025‑26._ | closed |
+| [**InvoiceStamp**](https://vvhybe.com/work/invoicestamp/) | Beautiful invoices, in seconds. An invoice and quote maker for iPhone, with Android next, a help center and a free generator on the web. _At BigBang.ma, 2026._ | closed |
+| [**Odoo POS modules**](https://vvhybe.com/work/bigbang-pos/) | Point-of-sale modules for Odoo 14 to 17, published on the Odoo Apps Store under BigBang.MA. _At BigBang.ma, 2023‑now._ | closed |
+| [**Odoo Client**](https://vvhybe.com/work/odoo-client/) | A typed JSON-RPC and XML-RPC client for Odoo 14 to 19, for Node.js, Next.js and React. _My own, 2026, on [npm](https://www.npmjs.com/package/@vvhybe/odoo-client)._ | closed |
+| [**jnaninyoga command center**](https://vvhybe.com/work/jnaninyoga-command-center/) | The studio's back office, on her phone: the week, check-ins, a credits wallet per student, health alerts, B2B invoicing, and the website's facts. _Client work, 2026._ | closed |
+| [**jnaninyoga**](https://vvhybe.com/work/jnaninyoga/) | A yoga studio's new site, made from its own logo, Marrakech's real sky, and a minute to breathe. _Client work, 2026._ | closed |
+| [**tebzira**](https://vvhybe.com/work/tebzira/) | Agent skills, blended in Marrakech: the recipes I use to ship real work, for Claude Code, Codex, Cursor and anything that reads Agent Skills. _My own, 2026._ | open |
 
-```txt
-vvhybe@marrakech:~$ neofetch
-      ████████▄▄        yassine@vvhybe
-      ██      ▀██       --------------
-  ▄▄  ██       ▀▀ ▄▄    role     erp developer @ BigBang Cloud
-  ▀▀██▄        ▄██▀▀    base     marrakech, morocco
-     ▀▀█▄▄  ▄▄█▀▀▄▄     day      odoo, erp, backend
-        ▀████▀▄██▀      night    typescript, react, next.js
-           ▄██▀▀        shell    bash, vim keys everywhere
-        ▄▄██▀           atelier  manga, photography, a book
-      ▄██▀██            os       vvhybe_os, 1-bit
-     ███  ██   ██       learning rust
-     ██   ██ ▄▄█▀       site     vvhybe.com
-     █████████▀         palette  #000000 #ffffff
-```
+The cold ones, kept for the record, are in [the archive](https://vvhybe.com/work/), all the way back to a cactus shop in 2021.
 
-```txt
-vvhybe@marrakech:~$ stack --list
-erp        odoo, backend
-web        typescript, react, next.js
-tools      bash, vim, git
-learning   rust
-```
+## in the open
+
+- [**dome**](https://github.com/vvhybe/dome): a minimalist dotfiles manager in Bash, and [my dotfiles](https://github.com/vvhybe/.dotfiles), the Linux desk it keeps in sync.
+- [**r/AgentsSkills**](https://www.reddit.com/r/AgentsSkills/): my community on Reddit for agent skills, what one is and a safety check before you install one.
+- [**the blog**](https://vvhybe.com/blog/): notes from the work. On dev.to and Medium first, on my site now.
+- [**CodePathe**](https://youtube.com/@codepathe): a YouTube channel and a community, to share my coding journey and my code with others.
+
+## the toolkit
+
+- **by day**, for the bills: Python · Odoo 14–19 · FastAPI · Redis · Docker · JSON-RPC · XML-RPC
+- **by night**, for the thrills: TypeScript · Next.js · React · Node.js · Supabase · Drizzle · Tailwind CSS · shadcn/ui · Express · MongoDB · Firebase · three.js · WebGL · GLSL
+- **in the shell**: Bash · Lua · Git · Vitest · Jest · Playwright
+- **in the studio**, the fine arts side: Illustrator · Photoshop · Figma · After Effects · Premiere Pro
+- **learning**, currently hurting: Rust · Go · NixOS · NestJS
+
+## by hand
+
+Away from the keyboard I draw manga, catch candid moments with my camera, and write a book in Arabic, slowly. They live in [the atelier](https://vvhybe.com/atelier/).
+
+## look closer
+
+Look closer at anything on [vvhybe.com](https://vvhybe.com): underneath, it's zeros and ones. And if you're the kind who opens the console, open it.
+
+## this page
+
+It's GitHub's own Markdown and nothing else: headings, a table, lists, links and one picture. No widgets, no stat cards, no typing animations, no badges, no HTML. A README can say who you are with the parts every README already has. The picture is rendered from the same 3D model my site uses.
 
 ---
 
-### `cat /etc/schedule`
-
-Two shifts, one person. The day shift pays the bills, the night shift is the fun part.
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ffffff','primaryTextColor':'#000000','primaryBorderColor':'#8b8b8b','lineColor':'#8b8b8b','secondaryColor':'#f2f2f2','tertiaryColor':'#ffffff','clusterBkg':'#f2f2f2','clusterBorder':'#8b8b8b','titleColor':'#000000','fontFamily':'monospace'}}}%%
-flowchart LR
-  subgraph day["/day"]
-    direction LR
-    A["odoo"] --> B["erp + backend"] --> C["the bills"]
-  end
-  subgraph night["/night"]
-    direction LR
-    D["typescript + next.js"] --> E["open source"] --> F["the thrills"]
-  end
-  C -.-> G(["vvhybe"])
-  F -.-> G
-```
-
----
-
-### `ls -la ~/projects`
-
-```txt
-drwxr-xr-x  papyrus            PDF rendering as a service. POST your data and a
-                               template, get a job id back, GET the finished PDF.
-                               Invoices, quotes, delivery notes. Made at BigBang Cloud.
-drwxr-xr-x  odoo-client        type-safe JSON-RPC and XML-RPC client for Odoo 14-19.
-                               Zero deps, native fetch, async pagination, retries.
-drwxr-xr-x  dome               dotfiles manager in Bash. Links, hooks, backups.
-drwxr-xr-x  handyscript        JavaScript utility library, with @tchisama.
-drwxr-xr-x  vvhybe_os          my portfolio, as a 1-bit terminal you browse like vim.
-```
-
-[`@vvhybe/odoo-client`](https://www.npmjs.com/package/@vvhybe/odoo-client) ·
-[`dome`](https://github.com/vvhybe/dome) ·
-[`handyscript`](https://github.com/handyscript/handyscript) ·
-[`vvhybe.com`](https://vvhybe.com)
-
----
-
-### `git log --graph`
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'git0':'#8b8b8b','git1':'#8b8b8b','git2':'#8b8b8b','gitBranchLabel0':'#000000','gitBranchLabel1':'#000000','gitBranchLabel2':'#000000','commitLabelColor':'#000000','commitLabelBackground':'#ffffff','tagLabelColor':'#000000','tagLabelBackground':'#f2f2f2','tagLabelBorder':'#8b8b8b','lineColor':'#8b8b8b','primaryTextColor':'#000000','fontFamily':'monospace'},'gitGraph':{'showCommitLabel':true,'mainBranchName':'main'}}}%%
-gitGraph
-  commit id: "2021-06 first shop, freelance" tag: "root"
-  branch school
-  commit id: "2021-09 OFPPT NTIC"
-  checkout main
-  commit id: "2021-12 first commit as whybe7"
-  checkout school
-  commit id: "2023-02 intern at M5 Tech"
-  checkout main
-  commit id: "2023-06 jnanin yoga site"
-  merge school id: "2023-07 DTS diploma" tag: "DTS"
-  commit id: "2023-11 BigBang Cloud" tag: "erp developer"
-  commit id: "2025-02 dome v2"
-  commit id: "2026-03 odoo-client"
-  branch rust
-  commit id: "2026 learning rust"
-  checkout main
-  commit id: "now" tag: "HEAD"
-```
-
----
-
-### `cat /etc/hobbies`
-
-```txt
-manga        drawn by hand, finished "someday"
-camera       candid "stolen moments"
-book         الشيئخيص: الشيئ (the Thing, the unknown X) comes before الشخص (the Person).
-             on a writing hiatus. not abandoned.
-anime        100+ watched. One Piece and Bleach still reign.
-k-thrillers  consumed at an alarming rate. looking for something better than
-             The Incheon Protocol.
-```
-
----
-
-### `cat TODO`
-
-- [x] ship `@vvhybe/odoo-client`
-- [x] turn a portfolio into a terminal you can browse like vim
-- [ ] stop fighting the Rust borrow checker
-- [ ] finish the manga (someday)
-- [ ] get back to the book
-
----
-
-### `man vvhybe`
-
-<details>
-<summary><code>:help</code> (press to open)</summary>
-
-<br>
-
-| keys | goes to |
-| --- | --- |
-| <kbd>:</kbd> <kbd>e</kbd> <kbd>work</kbd> | [vvhybe.com/work](https://vvhybe.com/work/): projects, told as case studies |
-| <kbd>:</kbd> <kbd>e</kbd> <kbd>about</kbd> | [vvhybe.com/about](https://vvhybe.com/about/): who I am, and what drives me |
-| <kbd>:</kbd> <kbd>e</kbd> <kbd>atelier</kbd> | [vvhybe.com/atelier](https://vvhybe.com/atelier/): sketchbook, manga, photos |
-| <kbd>:</kbd> <kbd>e</kbd> <kbd>cv</kbd> | [vvhybe.com/cv](https://vvhybe.com/cv/): a man page that prints as a one-page résumé |
-| <kbd>startx</kbd> | [vvhybe.com/?session=gui](https://vvhybe.com/?session=gui): the graphical session |
-
-**Easter egg:** open devtools on [vvhybe.com](https://vvhybe.com). Something comes out. Click to squish, <kbd>Esc</kbd> sends them home.
-
-</details>
-
----
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crawler-dark.svg">
-  <img alt="a small web crawler walking across the page" src="assets/crawler-light.svg" width="820">
-</picture>
-
-```txt
--- NORMAL --                                   vvhybe/README.md   1,1   All
-```
-
-[**vvhybe.com**](https://vvhybe.com) · [**linktr.ee/vvhybe**](https://linktr.ee/vvhybe)
-
-</div>
+[**vvhybe.com**](https://vvhybe.com) · [write to me](https://vvhybe.com/contact/) · [everywhere else](https://linktr.ee/vvhybe)
