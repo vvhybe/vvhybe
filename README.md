@@ -2,7 +2,7 @@
 
 I'm Yassine Bouba. On the internet I'm **vvhybe** (whybe7, before that). I'm a full-stack software engineer and artist in Marrakech, and my work bridges two worlds: enterprise business logic and modern web ecosystems.
 
-**By day** I'm a software engineer at BigBang.ma, working in Python and Odoo since 2023: data models, operational workflows, point-of-sale modules on the Odoo Apps Store, and concrete business problems solved within strict constraints. It pays the bills.
+**By day** I've been a software engineer at BigBang.ma since 2023, working on ERPs, system design and backends: data models, operational workflows, point-of-sale modules on the Odoo Apps Store, and concrete business problems solved within strict constraints. It pays the bills.
 
 **By night** I build clean web apps in TypeScript and Next.js. That's the part that pays in thrills. And I'm learning Rust, mostly so the borrow checker can teach me humility.
 
@@ -32,7 +32,7 @@ The cold ones, kept for the record, are in [the archive](https://vvhybe.com/work
 
 ## the toolkit
 
-- **by day**, for the bills: Python · Odoo 14–19 · FastAPI · Redis · Docker · JSON-RPC · XML-RPC
+- **by day**, for the bills: ERP · System design · Python · FastAPI · Redis · Docker · Odoo 14–19 · JSON-RPC · XML-RPC
 - **by night**, for the thrills: TypeScript · Next.js · React · Node.js · Supabase · Drizzle · Tailwind CSS · shadcn/ui · Express · MongoDB · Firebase · three.js · WebGL · GLSL
 - **in the shell**: Bash · Lua · Git · Vitest · Jest · Playwright
 - **in the studio**, the fine arts side: Illustrator · Photoshop · Figma · After Effects · Premiere Pro
